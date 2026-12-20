@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 200 200" width="512" height="512">
+  <!-- Higanbana: opaque white petals separated by lines of the pin colour (#c62828). Alternate petals mirror each other. -->
+  <defs>
+    <path id="petal" d="M100 104 C88 82 90 54 106 34 C113 26 125 24 130 31 C123 30 118 36 115 48 C112 68 111 88 100 104 Z"/>
+    <g id="stamen">
+      <path d="M100 100 C100 72 111 50 127 36" fill="none" stroke="#c62828" stroke-width="4" stroke-linecap="round"/>
+      <path d="M100 100 C100 72 111 50 127 36" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+      <ellipse cx="128" cy="35" rx="4.2" ry="2.7" transform="rotate(-40 128 35)" fill="#f5b82e" stroke="#c62828" stroke-width="1"/>
+    </g>
+    <g id="stamenS">
+      <path d="M100 100 C100 72 111 50 127 36" fill="none" stroke="#c62828" stroke-width="3.8" stroke-linecap="round"/>
+      <path d="M100 100 C100 72 111 50 127 36" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linecap="round"/>
+      <ellipse cx="128" cy="35" rx="4.2" ry="2.7" transform="rotate(-40 128 35)" fill="#f5b82e" stroke="#c62828" stroke-width="1"/>
+    </g>
+  </defs>
+  <g id="flower">
+    <g fill="#ffffff" stroke="#c62828" stroke-width="1.2" stroke-linejoin="round" transform="translate(100 100) scale(.9) translate(-100 -100)">
+      <use href="#petal" xlink:href="#petal" transform="rotate(30 100 100)"/>
+      <use href="#petal" xlink:href="#petal" transform="rotate(90 100 100) translate(200 0) scale(-1 1)"/>
+      <use href="#petal" xlink:href="#petal" transform="rotate(150 100 100)"/>
+      <use href="#petal" xlink:href="#petal" transform="rotate(210 100 100) translate(200 0) scale(-1 1)"/>
+      <use href="#petal" xlink:href="#petal" transform="rotate(270 100 100)"/>
+      <use href="#petal" xlink:href="#petal" transform="rotate(330 100 100) translate(200 0) scale(-1 1)"/>
+    </g>
+    <g fill="#ffffff" stroke="#c62828" stroke-width="1.2" stroke-linejoin="round">
+      <use href="#petal" xlink:href="#petal" transform="rotate(0 100 100)"/>
+      <use href="#petal" xlink:href="#petal" transform="rotate(60 100 100) translate(200 0) scale(-1 1)"/>
+      <use href="#petal" xlink:href="#petal" transform="rotate(120 100 100)"/>
+      <use href="#petal" xlink:href="#petal" transform="rotate(180 100 100) translate(200 0) scale(-1 1)"/>
+      <use href="#petal" xlink:href="#petal" transform="rotate(240 100 100)"/>
+      <use href="#petal" xlink:href="#petal" transform="rotate(300 100 100) translate(200 0) scale(-1 1)"/>
+    </g>
+    <use href="#stamen" xlink:href="#stamen" transform="rotate(30 100 100)"/>
+    <use href="#stamen" xlink:href="#stamen" transform="rotate(30 100 100) translate(200 0) scale(-1 1)"/>
+    <use href="#stamen" xlink:href="#stamen" transform="rotate(90 100 100)"/>
+    <use href="#stamen" xlink:href="#stamen" transform="rotate(90 100 100) translate(200 0) scale(-1 1)"/>
+    <use href="#stamen" xlink:href="#stamen" transform="rotate(150 100 100)"/>
+    <use href="#stamen" xlink:href="#stamen" transform="rotate(150 100 100) translate(200 0) scale(-1 1)"/>
+    <use href="#stamen" xlink:href="#stamen" transform="rotate(210 100 100)"/>
+    <use href="#stamen" xlink:href="#stamen" transform="rotate(210 100 100) translate(200 0) scale(-1 1)"/>
+    <use href="#stamen" xlink:href="#stamen" transform="rotate(270 100 100)"/>
+    <use href="#stamen" xlink:href="#stamen" transform="rotate(270 100 100) translate(200 0) scale(-1 1)"/>
+    <use href="#stamen" xlink:href="#stamen" transform="rotate(330 100 100)"/>
+    <use href="#stamen" xlink:href="#stamen" transform="rotate(330 100 100) translate(200 0) scale(-1 1)"/>
+    <circle cx="100" cy="100" r="5.5" fill="#ffffff" stroke="#c62828" stroke-width="1.2"/>
+  </g>
+</svg>
