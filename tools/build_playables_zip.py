@@ -11,7 +11,8 @@ OUT = os.path.join(ROOT, 'dist', 'mahjong-tile-match-playables.zip')
 INCLUDE = ['index.html', 'assets']
 UNUSED = {  # in the repo, but the game never loads them
     'assets/flower.png', 'assets/flower_blue.png', 'assets/flower_green.png',
-    'assets/pin1.png', 'assets/sou1.svg', 'assets/music/song2.mp3',
+    'assets/pin1.png', 'assets/sou1.svg', 'assets/peacock.png', 'assets/music/song2.mp3',
+    *('assets/f/ft_%s.svg' % n for n in ('plum', 'orchid', 'chrys', 'bamboo', 'spring', 'summer', 'autumn', 'winter')),
 }
 NAME_OK = re.compile(r'^[A-Za-z0-9_.\-]+$')
 MiB = 1024 * 1024

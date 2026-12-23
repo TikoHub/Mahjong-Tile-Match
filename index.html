@@ -170,16 +170,16 @@ function resumeAll(){
 /* ---------- Language (English / Spanish) ---------- */
 const I18N={
  en:{time:'Time',timeLeft:'Time left',tiles:'Tiles',moves:'Moves',hint:'Hint',undo:'Undo',shuffle:'Shuffle',newg:'New',music:'Music',sound:'Sound',lang:'ES',noMovesCamp:'Shuffle, undo a move or retry the level.',undo10:'Undo 10',endLocked:'Finish the campaign to unlock.',endless:'Endless',stage:'Stage {n}',mEndless:'Endless mode',endCleared:'Board cleared!',endBonus:'Clear bonus +{b}',endTime:'+{t} s added',endScore:'Endless score {s}',endNext:'Next board',noMovesEnd:'Shuffle costs 15 seconds.',lbEndless:'Endless',lbHourly:'Rankings reshuffle every hour.',menu:'Menu',mResume:'Resume',mContinue:'Continue campaign · Level {n}',mNewCamp:'New campaign',mFree:'Free play',mLb:'Leaderboards',mSettings:'Settings',mBack:'Back',lbCamp:'Campaign',lbLevels:'Levels',lbYou:'You',lbNone:'No score yet. Play to join the board!',lbBots:'Rivals are bots for now.',lbRank:'Your rank: {r} of {n}',musVol:'Music volume',sndVol:'Sound volume',camp:'Campaign',campCont:'Continue · Level {n} · {s} pts',campNew:'New campaign',campClose:'Close',campScore:'Campaign score {s}',campDone:'Campaign complete! 🏆',campBest:'Best campaign: {s}',campNewBest:'New best campaign score!',freePlay:'Free play',lab:'Sound style',lab_set:'Tile sounds',lab_sel:'Pick tile',lab_match:'Match',lab_wrong:'Wrong tile',lab_combo:'Combo',lab_cancel:'Put tile back',lab_win:'Victory',settings:'Settings',song:'Song',song1:'Song 1',song2:'Song 2',songAll:'Both songs',on:'On',off:'Off',langLbl:'Language',
-  grpNew:'Layouts',diamond:'Diamond',cross:'Cross',ring:'Ring',butterfly:'Butterfly',pagoda:'Pagoda',heart:'Heart',hourglass:'Hourglass',grpLevels:'Levels',grpClassic:'Classic layouts',grpPreviews:'Tile previews',
+  grpNew:'Layouts',diamond:'Diamond',cross:'Cross',ring:'Ring',butterfly:'Butterfly',pagoda:'Pagoda',heart:'Heart',hourglass:'Hourglass',grpLevels:'Levels',grpClassic:'Classic layouts',
   sou4:'Level 1 · Sou 4',sou6:'Level 2 · Sou 6',sou8:'Level 3 · Sou 8',pin1:'Level 4 · Pin 1',pin3:'Level 5 · Pin 3',pin5:'Level 6 · Pin 5',man3:'Level 7 · Man 3',man4:'Level 8 · Man 4',man5:'Level 9 · Man 5',score:'Score',cat_pin:'Pins',cat_sou:'Sou',cat_man:'Man',cat_honor:'Honors',cat_wild:'Flowers',bonus:'Time bonus +{b}',scoreLine:'Score {s}',bestScore:'Best score: {s}',newBestScore:'New best score!',turtle:'Turtle',pyramid:'Pyramid',easy:'Easy',
-  pins:'Pins',sous:'Sou (bamboo)',mans:'Man (characters)',honors:'Winds & dragons',flowers:'Flowers & seasons',
+  
   win:'You win! 🎉',levelDone:'Level complete! 🎉',summary:'Time {t} · {m} moves',remain:'Time left {t}',best:'Best: {t}',newBest:'New best time!',
   again:'Play again',playNext:'Play Next',next:'Next level',retry:'Try again',noMoves:'No more moves',noMovesText:'Shuffle the remaining tiles, or undo a move.',
   timeUp:"Time's up!",timeUpText:'You ran out of time with {n} tiles left.',shuffled:'Tiles shuffled',combo:'Combo'},
  es:{time:'Tiempo',timeLeft:'Tiempo',tiles:'Fichas',moves:'Jugadas',hint:'Pista',undo:'Deshacer',shuffle:'Mezclar',newg:'Nueva',music:'Música',sound:'Sonido',lang:'EN',noMovesCamp:'Mezcla, deshaz una jugada o reintenta el nivel.',undo10:'Deshacer 10',endLocked:'Completa la campaña para desbloquearlo.',endless:'Infinito',stage:'Etapa {n}',mEndless:'Modo infinito',endCleared:'¡Tablero completado!',endBonus:'Bono +{b}',endTime:'+{t} s de tiempo',endScore:'Puntos infinito {s}',endNext:'Siguiente tablero',noMovesEnd:'Mezclar cuesta 15 segundos.',lbEndless:'Infinito',lbHourly:'La clasificación se reordena cada hora.',menu:'Menú',mResume:'Reanudar',mContinue:'Continuar campaña · Nivel {n}',mNewCamp:'Nueva campaña',mFree:'Juego libre',mLb:'Clasificaciones',mSettings:'Ajustes',mBack:'Atrás',lbCamp:'Campaña',lbLevels:'Niveles',lbYou:'Tú',lbNone:'Aún sin puntaje. ¡Juega para entrar!',lbBots:'Por ahora los rivales son bots.',lbRank:'Tu puesto: {r} de {n}',musVol:'Volumen de la música',sndVol:'Volumen de sonidos',camp:'Campaña',campCont:'Continuar · Nivel {n} · {s} pts',campNew:'Nueva campaña',campClose:'Cerrar',campScore:'Puntos de campaña {s}',campDone:'¡Campaña completada! 🏆',campBest:'Mejor campaña: {s}',campNewBest:'¡Nuevo récord de campaña!',freePlay:'Juego libre',lab:'Estilo de sonido',lab_set:'Sonidos de fichas',lab_sel:'Elegir ficha',lab_match:'Pareja',lab_wrong:'Ficha bloqueada',lab_combo:'Combo',lab_cancel:'Soltar ficha',lab_win:'Victoria',settings:'Ajustes',song:'Canción',song1:'Canción 1',song2:'Canción 2',songAll:'Las dos',on:'Sí',off:'No',langLbl:'Idioma',
-  grpNew:'Tableros',diamond:'Diamante',cross:'Cruz',ring:'Anillo',butterfly:'Mariposa',pagoda:'Pagoda',heart:'Corazón',hourglass:'Reloj de arena',grpLevels:'Niveles',grpClassic:'Tableros clásicos',grpPreviews:'Vista previa de fichas',
+  grpNew:'Tableros',diamond:'Diamante',cross:'Cruz',ring:'Anillo',butterfly:'Mariposa',pagoda:'Pagoda',heart:'Corazón',hourglass:'Reloj de arena',grpLevels:'Niveles',grpClassic:'Tableros clásicos',
   sou4:'Nivel 1 · Sou 4',sou6:'Nivel 2 · Sou 6',sou8:'Nivel 3 · Sou 8',pin1:'Nivel 4 · Pin 1',pin3:'Nivel 5 · Pin 3',pin5:'Nivel 6 · Pin 5',man3:'Nivel 7 · Man 3',man4:'Nivel 8 · Man 4',man5:'Nivel 9 · Man 5',score:'Puntos',cat_pin:'Pines',cat_sou:'Sou',cat_man:'Man',cat_honor:'Honores',cat_wild:'Flores',bonus:'Bono de tiempo +{b}',scoreLine:'Puntos {s}',bestScore:'Mejor puntaje: {s}',newBestScore:'¡Nuevo mejor puntaje!',turtle:'Tortuga',pyramid:'Pirámide',easy:'Fácil',
-  pins:'Pines',sous:'Sou (bambú)',mans:'Man (caracteres)',honors:'Vientos y dragones',flowers:'Flores y estaciones',
+  
   win:'¡Has ganado! 🎉',levelDone:'¡Nivel completado! 🎉',summary:'Tiempo {t} · {m} jugadas',remain:'Te sobraron {t}',best:'Mejor: {t}',newBest:'¡Nuevo mejor tiempo!',
   again:'Jugar de nuevo',playNext:'Jugar otro',next:'Siguiente nivel',retry:'Reintentar',noMoves:'No hay más jugadas',noMovesText:'Mezcla las fichas que quedan o deshaz una jugada.',
   timeUp:'¡Se acabó el tiempo!',timeUpText:'Se te acabó el tiempo con {n} fichas en el tablero.',shuffled:'Fichas mezcladas',combo:'Combo'}
@@ -194,7 +194,7 @@ const T=(k,v)=>{let s=(I18N[lang]&&I18N[lang][k])||I18N.en[k]||k;if(v)for(const 
 
 /* Levels: the first three are shaped like the 4, 6 and 8 Sou tiles and have a time limit (seconds) */
 const LIMITS={sou4:210,sou6:300,sou8:420,pin1:600,pin3:480,pin5:540,man3:420,man4:470,man5:510};
-const LEVEL_KEYS=['sou4','sou6','sou8','pin1','pin3','pin5','man3','man4','man5'],NEW_KEYS=['diamond','cross','ring','butterfly','pagoda','heart','hourglass'],FREE_KEYS=[...NEW_KEYS,'pyramid','turtle'],PREVIEW_KEYS=['pins','sous','mans','honors','flowers'];
+const LEVEL_KEYS=['sou4','sou6','sou8','pin1','pin3','pin5','man3','man4','man5'],NEW_KEYS=['diamond','cross','ring','butterfly','pagoda','heart','hourglass'],FREE_KEYS=[...NEW_KEYS,'pyramid','turtle'];
 
 /* ---------- Layouts (units: a tile is 2 wide x 2 tall, z = layer) ---------- */
 /* shape(): build a board from a height function over a c x r grid; fn(u,v) gets coordinates centred on the middle of the grid */
@@ -246,11 +246,6 @@ const LAYOUTS={
     return t;
   },
 
-  pins(){const t=[];rect(t,0,8,0,3,0);return t;},   // preview boards: only one suit, 4 of each tile
-  sous(){const t=[];rect(t,0,8,0,3,0);return t;},
-  mans(){const t=[];rect(t,0,8,0,3,0);return t;},
-  honors(){const t=[];rect(t,0,6,0,3,0);return t;},
-  flowers(){const t=[];rect(t,0,7,0,1,0);return t;},
   /* new layouts (free play and endless mode) */
   diamond(){return shape(15,9,(u,v)=>{const n=Math.abs(u)/7+Math.abs(v)/4;return n>1.001?0:n<.12?4:n<.3?3:n<.6?2:1;});},
   cross(){return shape(15,11,(u,v)=>{const a=Math.abs(u),b=Math.abs(v);if(!((a<=1&&b<=5)||(b<=1&&a<=7)))return 0;return (a<=1&&b<=1)?(a===0&&b===0?4:3):((a<=1&&b<=3)||(b<=1&&a<=4))?2:1;});},
@@ -327,11 +322,9 @@ function newGame(key){
   tiles=LAYOUTS[layoutKey]().map(t=>({x:t.x,y:t.y,z:t.z,face:0,alive:true}));
   const n=tiles.length,full=(n===144);
   const np=full?68:n/2,F=Math.min(34,Math.ceil(np/2));
-  const SUIT={pins:[0,9],sous:[9,18],mans:[18,27],honors:[27,34]}[layoutKey]||[0,34];
-  const faces=shuffle([...Array(SUIT[1]-SUIT[0]).keys()].map(i=>i+SUIT[0])).slice(0,F);
+  const faces=shuffle([...Array(34).keys()]).slice(0,F);
   const pool=[];for(let k=0;k<np;k++)pool.push([faces[k%F],faces[k%F]]);
   if(full)pool.push([34,35],[36,37],[38,39],[40,41]); // flowers & seasons: any flower matches any flower
-  if(layoutKey==='flowers'){pool.length=0;for(let r=0;r<2;r++)pool.push([34,35],[36,37],[38,39],[40,41]);}
   assignFaces(tiles.map((_,i)=>i),pool);
   if(camp){hintsLeft=camp.h;undosLeft=camp.u;}
   score=0;chain=0;chainCat=null;
@@ -543,7 +536,7 @@ every(tick,250);
 function buildSelect(){
   const sel=$('layout'),cur=layoutKey;sel.innerHTML='';
   const grp=(label,keys)=>{const g=document.createElement('optgroup');g.label=label;keys.forEach(k=>{const o=document.createElement('option');o.value=k;o.textContent=T(k);g.appendChild(o);});sel.appendChild(g);};
-  grp(T('grpNew'),FREE_KEYS);grp(T('grpPreviews'),PREVIEW_KEYS);
+  grp(T('grpNew'),FREE_KEYS);
   sel.value=cur;
 }
 function applyLang(){
@@ -940,10 +933,10 @@ function txt(s,cx,cy,size,col){ctx.font='bold '+size+'px '+FONT;ctx.textAlign='c
 
 /* Pin artwork: assets/pin1.svg plus the higanbana in three colours. Sprites are pre-rasterised
    at the current tile size so drawing 100+ tiles per frame stays cheap. */
-const IMG={pin1:new Image(),fR:new Image(),fG:new Image(),fB:new Image(),sou1:new Image()};
+const IMG={pin1:new Image(),fR:new Image(),fG:new Image(),fB:new Image(),};
 let sprites={};
 for(const k in IMG)IMG[k].onload=()=>{sprites={};};
-IMG.sou1.src='assets/peacock.png';IMG.pin1.src='assets/pin1.svg';IMG.fR.src='assets/flower.svg';IMG.fG.src='assets/flower_green.svg';IMG.fB.src='assets/flower_blue.svg';
+IMG.pin1.src='assets/pin1.svg';IMG.fR.src='assets/flower.svg';IMG.fG.src='assets/flower_green.svg';IMG.fB.src='assets/flower_blue.svg';
 const PC={G:{c:'#1b7a3a',img:'fG'},R:{c:'#c62828',img:'fR'},B:{c:'#1f5fbf',img:'fB'}};
 const PIN_COL=[null,'GG','GRB','GGGG','BBRBB','GGRRRR','GGGRRRR','BBBBBBBB','GGGRRRBBB'];
 function ready(im){return im.complete&&im.naturalWidth>0;}
@@ -994,78 +987,97 @@ function drawPins(n,cx,cy,w,h){
   });
 }
 
-/* ---- Sou (bamboo): sticks drawn in code in the style of the reference, peacock is assets/peacock.png ---- */
-const SOU_COL={
-  G:{dark:'#256a3b',mid:'#4a9a63',light:'#a4d3b0',line:'#1d5530'},
-  R:{dark:'#a83030',mid:'#d4574f',light:'#f2aaa2',line:'#8a2121'}
-};
-/* One bamboo segment: a little barrel, pinched in the middle, outlined, with a soft vertical highlight. */
-function segArt(g,cx,y0,y1,sw,c){
-  const x0=cx-sw/2,x1=cx+sw/2,r=sw*.2,pinch=sw*.1,ym=(y0+y1)/2;
-  g.beginPath();
-  g.moveTo(x0+r,y0);g.lineTo(x1-r,y0);g.quadraticCurveTo(x1,y0,x1,y0+r);
-  g.quadraticCurveTo(x1-pinch*2,ym,x1,y1-r);g.quadraticCurveTo(x1,y1,x1-r,y1);
-  g.lineTo(x0+r,y1);g.quadraticCurveTo(x0,y1,x0,y1-r);
-  g.quadraticCurveTo(x0+pinch*2,ym,x0,y0+r);g.quadraticCurveTo(x0,y0,x0+r,y0);g.closePath();
-  const gr=g.createLinearGradient(x0,0,x1,0);
-  gr.addColorStop(0,c.dark);gr.addColorStop(.28,c.mid);gr.addColorStop(.5,c.light);gr.addColorStop(.72,c.mid);gr.addColorStop(1,c.dark);
-  g.fillStyle=gr;g.fill();
-  g.lineWidth=Math.max(.9,sw*.075);g.strokeStyle=c.line;g.lineJoin='round';g.stroke();
+/* ---- Sou (bamboo): drawn in code, the whole face is cached as one sprite per number and size ---- */
+/* [x, y, red?] as fractions of the face, measured from its centre; y spacing matches SOU_H */
+const SOU_POS=[null,null,
+ [[0,-.215],[0,.215]],
+ [[0,-.215,1],[-.21,.215],[.21,.215]],
+ [[-.19,-.215],[.19,-.215],[-.19,.215],[.19,.215]],
+ [[-.27,-.215],[.27,-.215],[0,0,1],[-.27,.215],[.27,.215]],
+ [[-.27,-.215],[0,-.215],[.27,-.215],[-.27,.215],[0,.215],[.27,.215]],
+ [[0,-.3,1],[-.27,0],[0,0],[.27,0],[-.27,.3],[0,.3],[.27,.3]],
+ null,
+ [[-.27,-.3],[0,-.3,1],[.27,-.3],[-.27,0],[0,0,1],[.27,0],[-.27,.3],[0,.3,1],[.27,.3]]
+];
+const SOU_H=[0,0,.39,.39,.39,.39,.39,.245,0,.245];
+/* calls stick(x,y,width,height,angle,red) for every stick of tile n (2..9), in pixels */
+function souLayout(n,w,h,sw,stick){
+  if(n===8){                       // upright sticks at the sides, a "Λ" above and a "V" below
+    const s=Math.min(sw,w*.14);
+    for(const sx of [-1,1])for(const sy of [-1,1])stick(sx*w*.34,sy*h*.215,s,h*.39,0,false);
+    const x0=w*.205,y0=h*.085,x1=w*.062,y1=h*.355,dx=x0-x1,dy=y1-y0,L=Math.hypot(dx,dy),a=Math.atan2(dx,dy);
+    for(const sx of [-1,1])for(const sy of [-1,1])stick(sx*(x0+x1)/2,sy*(y0+y1)/2,s,L*1.04,a*sx*sy,false);
+    return;
+  }
+  const s=n<5?sw*1.12:sw;
+  SOU_POS[n].forEach(p=>stick(p[0]*w,p[1]*h,s,h*SOU_H[n],0,!!p[2]));
 }
-/* A stick = two segments with a hairline gap, as in the reference. */
-function stickArt(g,cx,cy,sw,sh,col){
-  const c=SOU_COL[col],gap=Math.max(1.1,sw*.1),seg=(sh-gap)/2;
-  segArt(g,cx,cy-sh/2,cy-sh/2+seg,sw,c);
-  segArt(g,cx,cy+sh/2-seg,cy+sh/2,sw,c);
-}
-function stickSprite(col,sw,sh){
-  const key='s'+col+Math.round(sw*dpr)+'x'+Math.round(sh*dpr);if(sprites[key])return sprites[key];
-  const pw=Math.ceil((sw+4)*dpr),ph=Math.ceil((sh+4)*dpr),c=document.createElement('canvas');c.width=pw;c.height=ph;
-  const g=c.getContext('2d');g.scale(dpr,dpr);stickArt(g,pw/dpr/2,ph/dpr/2,sw,sh,col);
+function souSprite(n,w,h){
+  const key='sou'+n+'_'+Math.round(w*dpr)+'x'+Math.round(h*dpr);if(sprites[key])return sprites[key];
+  const pw=Math.ceil(w*dpr),ph=Math.ceil(h*dpr),c=document.createElement('canvas');c.width=pw;c.height=ph;
+  const g=c.getContext('2d');g.translate(pw/2,ph/2);g.scale(dpr,dpr);g.lineJoin='round';g.lineCap='round';
+  if(n===1)souOne(g,w,h);
+  else souLayout(n,w,h,w*.17,(x,y,sw,sh,a,red)=>{g.save();g.translate(x,y);if(a)g.rotate(a);souStick(g,sw,sh,red);g.restore();});
   return sprites[key]={c,pw,ph};
 }
-const BIRD_ASPECT=448/600;
-function birdSprite(w,h){
-  const key='b'+Math.round(w*dpr)+'x'+Math.round(h*dpr);if(sprites[key])return sprites[key];
-  if(!ready(IMG.sou1))return null;
-  const pw=Math.max(2,Math.round(w*dpr)),ph=Math.max(2,Math.round(h*dpr)),c=document.createElement('canvas');c.width=pw;c.height=ph;
-  const g=c.getContext('2d');g.imageSmoothingQuality='high';g.drawImage(IMG.sou1,0,0,pw,ph);return sprites[key]={c,pw,ph};
-}
-/* [x, y, colour, height as fraction of face height]; x,y in -1..1 units of the drawing area. 8 Sou is drawn separately. */
-const SOU=[
- null,
- [[0,-.5,'G'],[0,.5,'G']],
- [[0,-.5,'R'],[-.5,.5,'G'],[.5,.5,'G']],
- [[-.45,-.5,'G'],[.45,-.5,'G'],[-.45,.5,'G'],[.45,.5,'G']],
- [[-.5,-.6,'G'],[.5,-.6,'G'],[0,0,'R'],[-.5,.6,'G'],[.5,.6,'G']],
- [[-.6,-.5,'G'],[0,-.5,'G'],[.6,-.5,'G'],[-.6,.5,'G'],[0,.5,'G'],[.6,.5,'G']],
- [[0,-.8,'R',.22],[-.6,-.05,'G'],[0,-.05,'G'],[.6,-.05,'G'],[-.6,.72,'G'],[0,.72,'G'],[.6,.72,'G']],
- null,
- [[-.6,-.78,'G'],[0,-.78,'R'],[.6,-.78,'G'],[-.6,0,'G'],[0,0,'R'],[.6,0,'G'],[-.6,.78,'G'],[0,.78,'R'],[.6,.78,'G']]
-];
-function blitStick(col,sw,sh,x,y,deg){
-  const s=stickSprite(col,sw,sh);
-  ctx.save();ctx.translate(x,y);if(deg)ctx.rotate(deg*Math.PI/180);
-  ctx.drawImage(s.c,-s.pw/dpr/2,-s.ph/dpr/2,s.pw/dpr,s.ph/dpr);ctx.restore();
-}
 function drawSou(n,cx,cy,w,h){
-  if(n===1){
-    const bw=Math.min(w*.94,h*.92*BIRD_ASPECT),bh=bw/BIRD_ASPECT,s=birdSprite(bw,bh);
-    if(s)ctx.drawImage(s.c,cx-bw/2,cy-bh/2,bw,bh);
-    return;
-  }
-  if(n===8){
-    /* four upright sticks at the sides; from the lower (upper, at the bottom) end of each side stick a stick
-       runs to the middle, and the pairs meet: a "Λ" above and a "V" below */
-    const sw=w*.1,vx=w*.34,vy=h*.25,vh=h*.44;
-    for(const sx of [-1,1])for(const sy of [-1,1])blitStick('G',sw,vh,cx+sx*vx,cy+sy*vy);
-    const ex=vx-sw*.4,ey=h*.1,ay=h*.4,dx=ex,dy=ay-ey,L=Math.hypot(dx,dy),ang=Math.atan2(dx,dy)*180/Math.PI;
-    for(const sy of [-1,1])for(const sx of [-1,1])
-      blitStick('G',sw,L*.96,cx+sx*dx/2,cy+sy*(ay+ey)/2,ang*sx*sy);
-    return;
-  }
-  const aw=w*.84,ah=h*.78,sw=w*(n>=5?.095:.105),sh0=h*(n>=7||n===5?.27:n===2?.32:.33);
-  SOU[n-1].forEach(p=>blitStick(p[2],sw,p[3]?h*p[3]:sh0,cx+p[0]*aw/2,cy+p[1]*ah/2));
+  const s=souSprite(n,w,h),dw=s.pw/dpr,dh=s.ph/dpr;ctx.drawImage(s.c,cx-dw/2,cy-dh/2,dw,dh);
+}
+/* Direction A, "Oyu": flat inks of the Pin tiles, white Kazakh ram's-horn (қошқар мүйіз) inlay */
+const SA={green:'#1b7a3a',red:'#c62828',blue:'#1f5fbf',navy:'#1b2f63',paper:'#fffaf0'};
+function aSeg(g,sw,y0,y1){          // one internode: flared ends, slight waist
+  const a=sw/2,b=sw*.39,m=(y0+y1)/2,r=sw*.2;
+  g.beginPath();g.moveTo(-a+r,y0);g.lineTo(a-r,y0);g.quadraticCurveTo(a,y0,a,y0+r);
+  g.bezierCurveTo(b,y0+r*2,b,m,b,m);g.bezierCurveTo(b,m,b,y1-r*2,a,y1-r);
+  g.quadraticCurveTo(a,y1,a-r,y1);g.lineTo(-a+r,y1);g.quadraticCurveTo(-a,y1,-a,y1-r);
+  g.bezierCurveTo(-b,y1-r*2,-b,m,-b,m);g.bezierCurveTo(-b,m,-b,y0+r*2,-a,y0+r);
+  g.quadraticCurveTo(-a,y0,-a+r,y0);g.closePath();g.fill();
+}
+/* stem with two curls, pointing towards -y from (0,y0), length l, half-width r */
+function aHorn(g,y0,l,r){
+  const t=y0-l*.62,c=Math.min(r,l*.4);
+  g.beginPath();g.moveTo(0,y0);g.lineTo(0,t);
+  for(const s of [-1,1]){g.moveTo(0,t);g.bezierCurveTo(0,t-c*1.1,s*c*1.5,t-c*1.1,s*c*1.35,t);g.bezierCurveTo(s*c*1.2,t+c*.75,s*c*.35,t+c*.5,s*c*.55,t-c*.05);}
+  g.stroke();
+}
+function souStick(g,sw,sh,red){
+  const col=red?SA.red:SA.green,gap=Math.max(1,sh*.085),seg=(sh-gap)/2;
+  g.fillStyle=col;
+  aSeg(g,sw,-sh/2,-gap/2);aSeg(g,sw,gap/2,sh/2);
+  g.fillRect(-sw*.56,-gap*.55,sw*1.12,gap*1.1);          // node collar
+  g.strokeStyle=SA.paper;g.lineWidth=Math.max(.7,sw*.085);
+  for(const s of [1,-1]){g.save();g.scale(1,s);aHorn(g,-gap/2-seg*.16,seg*.7,sw*.19);g.restore();}
+}
+/* 1 Sou: a peacock built like a Pin: five tail "eyes" are small rosettes, it perches on a bamboo */
+function aEye(g,x,y,r){
+  const disc=(k,col)=>{g.fillStyle=col;g.beginPath();g.arc(x,y,r*k,0,7);g.fill();};
+  disc(1,SA.green);disc(.76,SA.paper);disc(.6,SA.blue);
+  g.fillStyle=SA.paper;for(let i=0;i<6;i++){g.save();g.translate(x,y);g.rotate(i*Math.PI/3);g.beginPath();g.ellipse(0,-r*.3,r*.08,r*.24,0,0,7);g.fill();g.restore();}
+  disc(.15,SA.red);
+}
+function souOne(g,w,h){
+  const u=w/100;g.scale(u,u);const H=h/u;   // 100 units wide, about 130 tall
+  g.translate(0,(H-130)*0);
+  const cy=2;
+  g.strokeStyle=SA.green;g.lineWidth=3.2;
+  const eyes=[[-158,35],[-124,42],[-90,45],[-56,42],[-22,35]].map(e=>[Math.cos(e[0]*Math.PI/180)*e[1],cy+Math.sin(e[0]*Math.PI/180)*e[1]*1.12]);
+  eyes.forEach(e=>{g.beginPath();g.moveTo(0,cy+14);g.quadraticCurveTo(e[0]*.35,e[1]*.7,e[0],e[1]);g.stroke();});
+  eyes.forEach(e=>aEye(g,e[0],e[1],11.5));
+  // perch
+  g.save();g.translate(0,49);g.rotate(-Math.PI/2);souStick(g,13,76,false);g.restore();
+  // legs
+  g.strokeStyle=SA.red;g.lineWidth=3;g.beginPath();g.moveTo(-6,32);g.lineTo(-7,44);g.moveTo(7,32);g.lineTo(8,44);g.stroke();
+  // body, neck and head in one shape
+  g.fillStyle=SA.navy;g.strokeStyle=SA.paper;g.lineWidth=2.4;
+  g.beginPath();g.moveTo(-5,-21);g.bezierCurveTo(4,-27,14,-20,9,-12);g.bezierCurveTo(5,-6,3,-2,9,3);
+  g.bezierCurveTo(24,12,23,37,0,37);g.bezierCurveTo(-23,37,-25,14,-11,4);g.bezierCurveTo(-4,-2,-12,-11,-5,-21);g.closePath();g.stroke();g.fill();
+  // beak, eye, crest
+  g.fillStyle=SA.red;g.beginPath();g.moveTo(10,-19);g.lineTo(21,-13);g.lineTo(9,-11);g.closePath();g.fill();
+  g.fillStyle=SA.paper;g.beginPath();g.arc(2,-17,3,0,7);g.fill();g.fillStyle=SA.navy;g.beginPath();g.arc(2.6,-17,1.5,0,7);g.fill();
+  g.strokeStyle=SA.navy;g.lineWidth=1.8;g.fillStyle=SA.red;
+  [[-9,-31],[-1,-34],[7,-32]].forEach(p=>{g.beginPath();g.moveTo(0,-22);g.lineTo(p[0],p[1]);g.stroke();g.beginPath();g.arc(p[0],p[1],3,0,7);g.fill();});
+  // wing with the same curl
+  g.strokeStyle=SA.paper;g.lineWidth=2.6;g.save();g.translate(0,35);aHorn(g,0,23,6.5);g.restore();
 }
 
 /* ---- Calligraphy glyphs (Man numerals, 萬, winds, dragons): transparent PNGs cut from the reference, assets/g/ ----
@@ -1099,21 +1111,193 @@ function drawGlyph(name,x,y,w,h,k,tint){
   const dw=s.pw/dpr,dh=s.ph/dpr;ctx.drawImage(s.c,x+m[0]*w-dw/2,y+m[1]*h-dh/2,dw,dh);
 }
 
-/* Flowers (梅蘭菊竹) and seasons (春夏秋冬): a small illustration with a calligraphy numeral 一-四 under it */
-const FT_NAMES=['ft_plum','ft_orchid','ft_chrys','ft_bamboo','ft_spring','ft_summer','ft_autumn','ft_winter'];
-const FTIMG=FT_NAMES.map(n=>{const im=new Image();im.onload=()=>{sprites={};};im.src='assets/f/'+n+'.svg';return im;});
-function ftSprite(i,size){
-  const key='f'+i+Math.round(size*dpr);if(sprites[key])return sprites[key];
-  const im=FTIMG[i];if(!ready(im))return null;
-  const px=Math.max(2,Math.round(size*dpr)),c=document.createElement('canvas');c.width=c.height=px;
-  c.getContext('2d').drawImage(im,0,0,px,px);return sprites[key]={c,px};
+/* ---- Flowers (梅蘭菊竹) and seasons (春夏秋冬): drawn in code; the art of each face is cached as a sprite ----
+   i = 0..3 plum, orchid, chrysanthemum, bamboo (they match each other), 4..7 spring, summer, autumn, winter (ditto). */
+function ftLeaf(g,x0,y0,x1,y1,wd,col,bend){
+  const dx=x1-x0,dy=y1-y0,L=Math.hypot(dx,dy),nx=-dy/L,ny=dx/L,b=bend||0,mx=x0+dx*.5+nx*b,my=y0+dy*.5+ny*b;
+  g.fillStyle=col;g.beginPath();g.moveTo(x0,y0);g.quadraticCurveTo(mx+nx*wd,my+ny*wd,x1,y1);g.quadraticCurveTo(mx-nx*wd,my-ny*wd,x0,y0);g.fill();
 }
+function ftDot(g,x,y,r,col){g.fillStyle=col;g.beginPath();g.arc(x,y,r,0,7);g.fill();}
+function ftLine(g,col,lw,path){g.strokeStyle=col;g.lineWidth=lw;g.beginPath();path();g.stroke();}
+/* stem ending in two ram's-horn curls, from (0,0) towards -y */
+function ftHorn(g,col,lw,len,r){
+  ftLine(g,col,lw,()=>{g.moveTo(0,0);g.lineTo(0,-len);
+    for(const s of [-1,1]){g.moveTo(0,-len);g.bezierCurveTo(0,-len-r*1.15,s*r*1.55,-len-r*1.15,s*r*1.4,-len);g.bezierCurveTo(s*r*1.25,-len+r*.8,s*r*.35,-len+r*.55,s*r*.55,-len-r*.05);}});
+}
+/* seasons: ivory inlay on a navy eight-corner plate */
+const FTA={navy:'#1b2f63',ivory:'#fff6e0',gold:'#ffc247'};
+const FT_SEASON=[
+ (g,P)=>{                                            // spring: a swallow with a forked tail
+  g.save();g.rotate(-.12);
+  ftLeaf(g,-8,8,-40,38,6,P.body,-3);ftLeaf(g,-8,8,-20,42,6,P.body,3);
+  ftLeaf(g,4,-2,-38,-22,17,P.body,-6);ftLeaf(g,6,-4,6,-43,15,P.body,-7);
+  g.fillStyle=P.body;g.beginPath();g.moveTo(-14,14);g.bezierCurveTo(-8,-8,10,-20,28,-18);g.bezierCurveTo(40,-15,38,0,24,8);g.bezierCurveTo(10,18,-4,20,-14,14);g.fill();
+  g.fillStyle=P.belly;g.beginPath();g.moveTo(-6,14);g.bezierCurveTo(4,4,18,-2,31,-3);g.bezierCurveTo(26,11,8,20,-6,14);g.fill();
+  ftDot(g,29,-6,5.5,P.throat);ftDot(g,28,-13,2.8,P.belly);ftLeaf(g,35,-12,45,-13,4,P.throat);
+  g.restore();
+ },
+ (g,P)=>{                                            // summer: a sun with pointed rays
+  for(let i=0;i<12;i++){g.save();g.rotate(i*Math.PI/6);const l=i%2?33:42,wd=i%2?5:8;
+    g.fillStyle=i%2?P.petal2:P.sun;g.beginPath();g.moveTo(-wd,-20);g.lineTo(0,-l);g.lineTo(wd,-20);g.closePath();g.fill();g.restore();}
+  ftDot(g,0,0,24,P.line);ftDot(g,0,0,22,P.sun);
+  for(let i=0;i<4;i++){g.save();g.rotate(i*Math.PI/2);ftHorn(g,P.vein,2.6,8,6);g.restore();}
+  ftDot(g,0,0,3.2,P.vein);
+ },
+ (g,P)=>{                                            // autumn: a maple leaf
+  const pts=[[0,-42],[8,-25],[18,-30],[15,-10],[30,-22],[32,-13],[43,-15],[36,2],[41,7],[20,20],[23,27],[3,24],[-3,24],[-23,27],[-20,20],[-41,7],[-36,2],[-43,-15],[-32,-13],[-30,-22],[-15,-10],[-18,-30],[-8,-25]];
+  ftLine(g,P.wood,5,()=>{g.moveTo(0,20);g.quadraticCurveTo(0,34,7,42);});
+  g.fillStyle=P.autumn;g.beginPath();pts.forEach((p,i)=>i?g.lineTo(p[0],p[1]):g.moveTo(p[0],p[1]));g.closePath();g.fill();
+  ftLine(g,P.vein,2.6,()=>{g.moveTo(0,22);g.lineTo(0,-30);for(const s of [-1,1]){g.moveTo(0,12);g.lineTo(s*30,-10);g.moveTo(0,15);g.lineTo(s*29,8);}});
+ },
+ (g,P)=>{                                            // winter: a snowflake whose arms end in ram's-horn curls
+  for(let i=0;i<6;i++){g.save();g.rotate(i*Math.PI/3);ftHorn(g,P.snow,4.6,31,7.5);
+    ftLine(g,P.snow,4,()=>{g.moveTo(-9,-27);g.lineTo(0,-19);g.lineTo(9,-27);});g.restore();}
+  ftDot(g,0,0,7,P.snow);ftDot(g,0,0,2.8,P.line);
+ }
+];
+function ftSeason(g,i,H){
+  const bg=FTA.navy,top=6,bot=H*.72;
+  const shape=d=>{const k=13;g.beginPath();g.moveTo(7+d+k,top+d);g.lineTo(93-d-k,top+d);g.lineTo(93-d,top+d+k);g.lineTo(93-d,bot-d-k);g.lineTo(93-d-k,bot-d);g.lineTo(7+d+k,bot-d);g.lineTo(7+d,bot-d-k);g.lineTo(7+d,top+d+k);g.closePath();};
+  shape(0);g.fillStyle=bg;g.fill();shape(3.6);g.strokeStyle=FTA.gold;g.lineWidth=1.8;g.stroke();
+  const P={body:FTA.ivory,belly:FTA.gold,throat:FTA.gold,sun:FTA.gold,petal2:FTA.gold,autumn:FTA.gold,wood:FTA.gold,vein:bg,snow:FTA.ivory,line:bg};
+  g.save();g.translate(50,(top+bot)/2);g.scale(.94,.94);FT_SEASON[i-4](g,P);g.restore();
+}
+/* ---- brushes for the flowers ---- */
+function ftRnd(seed){let s=seed*7919%2147483647||1;return()=>(s=s*48271%2147483647)/2147483647;}
+function ftAt(p,t){const u=1-t,a=u*u*u,b=3*u*u*t,c=3*u*t*t,d=t*t*t;return[a*p[0]+b*p[2]+c*p[4]+d*p[6],a*p[1]+b*p[3]+c*p[5]+d*p[7]];}
+function ftSide(p,width,side,n){const out=[];for(let i=0;i<=n;i++){const t=i/n,q=ftAt(p,t),a=ftAt(p,Math.max(0,t-.01)),b=ftAt(p,Math.min(1,t+.01)),dx=b[0]-a[0],dy=b[1]-a[1],L=Math.hypot(dx,dy)||1,w=width(t)*side/2;out.push([q[0]-dy/L*w,q[1]+dx/L*w]);}return out;}
+/* a stroke along the cubic p=[x0,y0,..,x3,y3] whose width is width(t); l/r scale the two sides */
+function ftBrush(g,p,width,col,l,r){
+  const A=ftSide(p,width,l===undefined?1:l,28),B=ftSide(p,width,r===undefined?-1:r,28);
+  g.fillStyle=col;g.beginPath();A.forEach((q,i)=>i?g.lineTo(q[0],q[1]):g.moveTo(q[0],q[1]));
+  for(let i=B.length-1;i>=0;i--)g.lineTo(B[i][0],B[i][1]);g.closePath();g.fill();
+}
+function ftGrad(g,x0,y0,x1,y1,stops){const gr=g.createLinearGradient(x0,y0,x1,y1);stops.forEach((c,i)=>gr.addColorStop(i/(stops.length-1),c));return gr;}
+/* petal from (x,y) towards angle a (degrees). o: tip 'round'|'point'|'notch', c (gradient stops), edge, lw, vein, sq (flower tilt) */
+function ftPetal(g,x,y,a,len,wd,o){
+  g.save();g.translate(x,y);if(o.sq)g.scale(1,o.sq);g.rotate(a*Math.PI/180);
+  const h=wd/2,L=len;
+  g.beginPath();g.moveTo(0,0);
+  if(o.tip==='point'){g.bezierCurveTo(L*.2,-h*.8,L*.55,-h*1.25,L,0);g.bezierCurveTo(L*.55,h*1.25,L*.2,h*.8,0,0);}
+  else{g.bezierCurveTo(L*.18,-h*.55,L*.45,-h*1.15,L*.78,-h);
+    if(o.tip==='notch'){g.bezierCurveTo(L*1.02,-h*.85,L*1.06,-h*.2,L*.93,0);g.bezierCurveTo(L*1.06,h*.2,L*1.02,h*.85,L*.78,h);}
+    else{g.bezierCurveTo(L*1.06,-h*.82,L*1.06,h*.82,L*.78,h);}
+    g.bezierCurveTo(L*.45,h*1.15,L*.18,h*.55,0,0);}
+  g.closePath();
+  g.fillStyle=ftGrad(g,0,0,L,0,o.c);g.fill();
+  if(o.edge){g.strokeStyle=o.edge;g.lineWidth=o.lw||.8;g.stroke();}
+  if(o.vein){g.strokeStyle=o.vein;g.lineWidth=.7;g.beginPath();g.moveTo(L*.08,0);g.quadraticCurveTo(L*.4,-h*.12,L*.72,0);
+    g.moveTo(L*.12,h*.08);g.quadraticCurveTo(L*.35,h*.4,L*.6,h*.48);g.moveTo(L*.12,-h*.08);g.quadraticCurveTo(L*.35,-h*.4,L*.6,-h*.48);g.stroke();}
+  g.restore();
+}
+/* a blade leaf: two halves of different shade and a midrib */
+function ftBlade(g,p,wd,dark,light,rib){
+  const f=t=>wd*Math.pow(Math.sin(Math.PI*Math.min(1,t*.86+.07)),.8)*(t>.9?(1-t)*10:1);
+  ftBrush(g,p,f,dark,1,0);ftBrush(g,p,f,light,0,-1);
+  if(rib){g.strokeStyle=rib;g.lineWidth=.7;g.beginPath();g.moveTo(p[0],p[1]);g.bezierCurveTo(p[2],p[3],p[4],p[5],p[6],p[7]);g.stroke();}
+}
+/* deeply lobed chrysanthemum leaf from (0,0) along +x */
+function ftLobed(g,x,y,a,len,fill,vein,edge){
+  g.save();g.translate(x,y);g.rotate(a*Math.PI/180);g.scale(len/40,len/40);
+  const half=[[4,-2],[9,-11],[15,-13],[14,-6],[20,-7],[25,-14],[31,-12],[28,-5],[34,-6],[40,0]];
+  g.beginPath();g.moveTo(0,0);for(let i=0;i<half.length-1;i+=1){const p=half[i],q=half[i+1];g.quadraticCurveTo(p[0],p[1],(p[0]+q[0])/2,(p[1]+q[1])/2);}g.lineTo(40,0);
+  for(let i=half.length-2;i>0;i--){const p=half[i],q=half[i-1];g.quadraticCurveTo(p[0],-p[1],(p[0]+q[0])/2,-(p[1]+q[1])/2);}g.lineTo(0,0);g.closePath();
+  g.fillStyle=fill;g.fill();if(edge){g.strokeStyle=edge;g.lineWidth=.9;g.stroke();}
+  g.strokeStyle=vein;g.lineWidth=.9;g.beginPath();g.moveTo(1,0);g.quadraticCurveTo(20,-1.5,35,0);
+  for(const [a0,x1,y1] of [[8,14,-8],[18,27,-9]]){g.moveTo(a0,-.5);g.quadraticCurveTo(a0+4,-3,x1,y1);g.moveTo(a0,-.5);g.quadraticCurveTo(a0+4,2,x1,-y1);}g.stroke();g.restore();
+}
+function ftArt(i,w,h){
+  const key='ft'+i+'_'+Math.round(w*dpr)+'x'+Math.round(h*dpr);if(sprites[key])return sprites[key];
+  const pw=Math.ceil(w*dpr),ph=Math.ceil(h*dpr),c=document.createElement('canvas');c.width=pw;c.height=ph;
+  const g=c.getContext('2d');g.scale(pw/100,pw/100);g.lineJoin='round';g.lineCap='round';
+  ftPaint(g,i,100*ph/pw);
+  return sprites[key]={c,pw,ph};
+}
+function ftNumeral(i,cx,cy,h,col){
+  const nm='man_'+((i%4)+1),m=GMETA[nm],gs=glyphSprite(nm,m[3]*h*.6,col);
+  if(gs){const dw=gs.pw/dpr,dh=gs.ph/dpr;ctx.drawImage(gs.c,cx-dw/2,cy-dh/2,dw,dh);}
+}
+function ftdPlum(g,x,y,r,rot,sq){
+  const o={tip:'round',sq,c:['#d4587c','#ee9db1','#fbdde1'],edge:'rgba(160,45,85,.55)',lw:.8};
+  for(let i=0;i<5;i++)ftPetal(g,x,y,rot+i*72,r,r*1.08,o);
+  const q=ftRnd(Math.round(x*7+y));
+  g.save();g.translate(x,y);g.scale(1,sq||1);
+  ftDot(g,0,0,r*.22,'#a8284e');
+  for(let i=0;i<13;i++){const a=i*Math.PI*2/13+q()*.4,l=r*(.36+q()*.24);
+    ftLine(g,'#8e2344',.7,()=>{g.moveTo(0,0);g.quadraticCurveTo(Math.cos(a)*l*.4,Math.sin(a)*l*.7,Math.cos(a)*l,Math.sin(a)*l);});
+    ftDot(g,Math.cos(a)*l,Math.sin(a)*l,r*.065,'#f4b92e');}
+  g.restore();
+}
+function ftdBud(g,x,y,r,a){
+  g.save();g.translate(x,y);g.rotate(a);
+  const gr=g.createRadialGradient(-r*.35,-r*.35,r*.1,0,0,r);gr.addColorStop(0,'#f6b7c4');gr.addColorStop(1,'#c43d66');
+  ftDot(g,0,0,r,gr);
+  for(const s of [-1,0,1])ftPetal(g,0,r*1.05,-90+s*38,r*1.05,r*.6,{tip:'point',c:['#5a2b2a','#8a4a3a']});
+  g.restore();
+}
+/* ---- the four flowers: one family on one shared plate. Pictures are centred on (0,0) and fill about -38..38 ---- */
+const FT_BLOOM=[
+ (g,P)=>{                                            // plum: a short branch, one big blossom and two small ones
+  const limb=(p,a,b)=>{ftBrush(g,p,t=>a+(b-a)*t,P.wood);ftBrush(g,p,t=>(a+(b-a)*t)*.3,P.woodLit,1,0);};
+  limb([-31,27,-16,24,-9,13,-6,0],9,5.5);limb([-6,0,0,-14,13,-14,22,-28],5.5,2);limb([-9,13,4,24,13,15,24,20],4.5,2);
+  ftdBud(g,-27,-6,5,-.9);ftdBud(g,30,-3,4.4,1.5);limb([-12,14,-18,6,-24,4,-26,-3],2.6,1.2);
+  ftdPlum(g,19,-23,15,-80,.92);ftdPlum(g,21,18,15.5,-66,.9);ftdPlum(g,-10,-7,24,-96,.95);
+ },
+ (g,P)=>{                                            // orchid: four broad leaves and one large flower
+  for(const [p,w] of [[[0,37,-8,6,-22,-4,-36,8],10],[[2,37,10,8,24,2,36,14],10],[[-2,37,-20,22,-28,26,-34,32],8],[[2,37,16,24,26,28,32,33],8]])
+    ftBlade(g,p,w,P.leafD,P.leafL,P.rib);
+  ftBrush(g,[0,37,-2,24,3,14,0,0],t=>4,P.stalk);
+  const x=0,y=-7,r=29,s={tip:'point',c:P.sepal,edge:P.orchidEdge,vein:P.orchidVein},p={tip:'round',c:P.petal,edge:P.orchidEdge,vein:P.orchidVein};
+  ftPetal(g,x,y,-90,r*1.14,r*.6,s);ftPetal(g,x,y,14,r*1.2,r*.54,s);ftPetal(g,x,y,166,r*1.2,r*.54,s);
+  ftPetal(g,x,y,-36,r*.92,r*.6,p);ftPetal(g,x,y,-144,r*.92,r*.6,p);
+  ftPetal(g,x,y,90,r*.8,r*.72,{tip:'notch',c:['#f2c84b','#fff3d6','#fffaf0'],edge:'rgba(120,40,100,.75)',lw:1});
+  for(const [a,b,c] of [[-.13,.36,.07],[.11,.43,.06],[0,.57,.085],[-.17,.57,.045],[.18,.6,.045]])ftDot(g,x+a*r,y+b*r,c*r,'#a3195b');
+  ftPetal(g,x,y+2,-90,r*.36,r*.28,{tip:'round',c:['#fbe9a8','#f2e2f4'],edge:'rgba(110,40,110,.65)'});
+  ftDot(g,x,y-8,2.4,'#8a1f5c');
+ },
+ (g,P)=>{                                            // chrysanthemum: one big head with two leaves
+  ftLobed(g,-6,18,148,34,P.leafL,P.rib);ftLobed(g,6,18,32,34,P.leafD,P.rib);
+  const cx=0,cy=-3,q=ftRnd(5);
+  const ring=(n,len,wd,off,c,bend)=>{for(let i=0;i<n;i++){
+    const a=off+i*Math.PI*2/n+(q()-.5)*.12,l=len*(.92+q()*.14),b=bend*(.6+q()*.8),ca=Math.cos(a),sa=Math.sin(a)*.95;
+    const ex=cx+ca*l-sa*b,ey=cy+sa*l+ca*b,p=[cx,cy,cx+ca*l*.4+sa*b*.3,cy+sa*l*.4-ca*b*.3,cx+ca*l*.8-sa*b*.2,cy+sa*l*.8+ca*b*.2,ex,ey];
+    const f=t=>wd*Math.min(1,.3+t*1.3)*(t>.82?Math.sqrt(Math.max(0,1-(t-.82)/.19)):1);
+    ftBrush(g,p,t=>f(t)+1.2,P.gEdge);ftBrush(g,p,f,ftGrad(g,cx,cy,ex,ey,c));}};
+  ring(18,36,8,0,['#b9670c','#eea31c','#ffd257'],5);
+  ring(14,27,7.8,.2,['#c97610','#f6b526','#ffe070'],4);
+  ring(11,18,7,.05,['#c87008','#fbc234','#ffea96'],-4);
+  ring(7,10,5.4,.35,['#a95a06','#eea21c','#ffdf72'],-3);
+  ftDot(g,cx,cy,3.4,'#a96206');
+ },
+ (g,P)=>{                                            // bamboo: one cane and a few broad leaves
+  const culm=[-19,37,-18,14,-12,-12,-1,-37];
+  ftBrush(g,culm,t=>8.6-t*3,P.culm);ftBrush(g,culm,t=>(8.6-t*3)*.34,P.culmLit,1,0);
+  for(const t of [.27,.68]){const s=ftAt(culm,t);ftLine(g,P.node,3,()=>{g.moveTo(s[0]-4.6,s[1]-.4);g.quadraticCurveTo(s[0],s[1]+1.6,s[0]+4.8,s[1]-1.2);});}
+  ftLine(g,P.culm,2.2,()=>{g.moveTo(-9,-13);g.quadraticCurveTo(0,-22,8,-19);g.moveTo(-16,14);g.quadraticCurveTo(-8,6,2,10);});
+  const leaf=(x,y,ex,ey,w,l)=>{const dx=ex-x,dy=ey-y,p=[x,y,x+dx*.3+dy*.07,y+dy*.3-dx*.07,x+dx*.7+dy*.1,y+dy*.7-dx*.1,ex,ey];ftBlade(g,p,w,l?P.leafL:P.leafD,l?P.leafL2:P.leafL,P.rib);};
+  leaf(6,-20,37,-27,11,1);leaf(6,-20,36,3,12,0);leaf(6,-20,9,11,11,1);leaf(6,-20,27,-38,8,0);
+  leaf(0,9,33,23,11,1);leaf(0,9,9,39,11,0);leaf(-7,-22,-36,-16,9,0);leaf(-13,8,-36,22,9,1);
+ }
+];
+function ftFlower(g,i,H){
+  const top=6,bot=H*.72,cy=(top+bot)/2,P=FTP.pal;
+  FTP.plate(g,cy,top,bot);
+  g.save();g.translate(50,cy+FTP.dy[i]);g.scale(FTP.k[i],FTP.k[i]);FT_BLOOM[i](g,P);g.restore();
+}
+function ftPaint(g,i,H){if(i<4)ftFlower(g,i,H);else ftSeason(g,i,H);}
 function drawFlowerTile(i,x,y,w,h){
-  const s=ftSprite(i,Math.min(w*.9,h*.56));
-  if(s){const d=s.px/dpr;ctx.drawImage(s.c,x+w/2-d/2,y+h*.4-d/2,d,d);}
-  const nm='man_'+((i%4)+1),m=GMETA[nm],gs=glyphSprite(nm,m[3]*h*.6,i<4?INK2:RED2);
-  if(gs){const dw=gs.pw/dpr,dh=gs.ph/dpr;ctx.drawImage(gs.c,x+w/2-dw/2,y+h*.84-dh/2,dw,dh);}
+  const s=ftArt(i,w,h);ctx.drawImage(s.c,x,y,s.pw/dpr,s.ph/dpr);
+  ftNumeral(i,x+w/2,y+h*.85,h,i<4?FTP.num:FTA.navy);
 }
+/* Plate H: a pale rose arch inside a bold mauve frame: light on the board, unmistakable outline */
+const FTP={num:'#9c3f6c',k:[.88,.86,.88,.86],dy:[3,3,3,3],
+  pal:{wood:'#5b3a33',woodLit:'#a87d68',leafD:'#2c6b45',leafL:'#4f9460',leafL2:'#83b873',rib:'rgba(228,244,208,.65)',stalk:'#6f8f43',
+    sepal:['#4a1770','#7b3fa8','#b98ada'],petal:['#642a90','#9c62c2','#d9bdeb'],orchidEdge:'rgba(55,10,85,.7)',orchidVein:'rgba(50,5,80,.45)',
+    gEdge:'#94500a',culm:'#57853a',culmLit:'#a9c873',node:'#2f4f22'},
+  plate(g,cy,top,bot){
+    const shape=d=>{const l=8+d,r=92-d,b=bot-d;g.beginPath();g.moveTo(l,top+42);g.arc(50,top+42,42-d,Math.PI,0);g.lineTo(r,b-7);g.quadraticCurveTo(r,b,r-7,b);g.lineTo(l+7,b);g.quadraticCurveTo(l,b,l,b-7);g.closePath();};
+    shape(0);g.fillStyle='#9c3f6c';g.fill();shape(5);g.fillStyle='#f9dde3';g.fill();shape(7.4);g.strokeStyle='#ffffff';g.lineWidth=1.2;g.stroke();
+  }};
 const NUM='一二三四五六七八九',WIND='東南西北';
 const FLOWER=['梅','蘭','菊','竹'],FCOL=['#d6336c','#7b3fb5','#e8a200','#1b7a3a'];
 const SEASON=['春','夏','秋','冬'],SCOL=['#2a9d4a','#e53935','#e67e22','#1f78c8'];
