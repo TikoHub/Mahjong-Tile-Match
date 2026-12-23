@@ -1080,11 +1080,11 @@ function souOne(g,w,h){
   g.strokeStyle=SA.paper;g.lineWidth=2.6;g.save();g.translate(0,35);aHorn(g,0,23,6.5);g.restore();
 }
 
-/* ---- Calligraphy glyphs (Man numerals, 萬, winds, dragons): transparent PNGs cut from the reference, assets/g/ ----
+/* ---- Calligraphy glyphs (Man numerals, 萬, winds, dragons): transparent images cut from the reference, assets/g/ ----
    [centre x, centre y, width, height] as fractions of the reference tile; drawn scaled by tile height. */
 const GMETA={"man_1":[0.475,0.263,0.684,0.128],"man_wan":[0.475,0.692,0.684,0.474],"man_2":[0.487,0.274,0.705,0.286],"man_3":[0.488,0.267,0.667,0.346],"man_4":[0.494,0.282,0.683,0.286],"man_5":[0.494,0.265,0.614,0.354],"man_6":[0.475,0.259,0.713,0.361],"man_7":[0.506,0.263,0.639,0.338],"man_8":[0.5,0.259,0.815,0.301],"man_9":[0.53,0.263,0.732,0.368],"wind_W":[0.515,0.519,0.748,0.594],"dragon_green":[0.495,0.508,0.827,0.737],"dragon_red":[0.519,0.519,0.692,0.789],"wind_S":[0.528,0.5,0.689,0.737],"wind_N":[0.519,0.504,0.781,0.639],"wind_E":[0.51,0.496,0.796,0.786],"dragon_white":[0.495,0.5,0.771,0.809]};
 const GIMG={};
-for(const k in GMETA){GIMG[k]=new Image();GIMG[k].onload=()=>{sprites={};};GIMG[k].src='assets/g/'+k+'.png';}
+for(const k in GMETA){GIMG[k]=new Image();GIMG[k].onload=()=>{sprites={};};GIMG[k].src='assets/g/'+k+'.webp';}
 function glyphSprite(name,ph,tint){
   const key='g'+name+Math.round(ph*dpr)+(tint||'');if(sprites[key])return sprites[key];
   const im=GIMG[name];if(!ready(im))return null;
