@@ -94,7 +94,6 @@ tap = cut(load("match_2"), 0, 160)                                        # pick
 domino = cut(load("match_p3_1", "round2/trimmed"), 0, 90, 10)             # the strike the author liked
 
 CLIPS = {  # name: (samples, peak dBFS, end fade ms)
-    "tap": (tap, -6, 8),
     "f_tap": (resample(domino, .8), -6, 8),                                 # set F pick/put: the domino strike, lower and a bit longer
     "hit_f": (domino, -2, 8),                                              # pair, as chosen before
     # pair = the pick hit twice (second one lower, 9 ms later) with the domino strike under it

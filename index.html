@@ -59,8 +59,6 @@
   #setPanel h3{margin:0 0 8px;font-size:15px;opacity:.9}
   .srow{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:6px 0;font-size:14px}
   .srow button,.srow select{min-width:92px;padding:6px 10px}
-  #lab .srow select{min-width:0;flex:1}
-  #lab .srow button{min-width:0;padding:6px 10px}
   #setPanel h3.sub{margin-top:12px;padding-top:10px;border-top:1px solid rgba(255,255,255,.12)}
   .srow input[type=range]{flex:1;min-width:0;accent-color:#6fa3d8;height:22px;margin:0}
   .srow button.off{background:#4a5565;opacity:.8}
@@ -102,8 +100,6 @@
       <div class="srow"><span id="tSound">Sound</span><button id="bSound"></button></div>
       <div class="srow"><span id="tSndVol">Sound volume</span><input type="range" id="rSnd" min="0" max="100" step="1"></div>
       <div class="srow"><span id="tLang">Language</span><select id="langSel"><option value="en">English</option><option value="es">Español</option></select></div>
-      <h3 class="sub" id="tLab">Sound style</h3>
-      <div id="lab"></div>
     </div>
     <div id="overlay"><div id="card"></div></div>
   </div>
@@ -169,14 +165,14 @@ function resumeAll(){
 
 /* ---------- Language (English / Spanish) ---------- */
 const I18N={
- en:{time:'Time',timeLeft:'Time left',tiles:'Tiles',moves:'Moves',hint:'Hint',undo:'Undo',shuffle:'Shuffle',newg:'New',music:'Music',sound:'Sound',lang:'ES',noMovesCamp:'Shuffle, undo a move or retry the level.',undo10:'Undo 10',endLocked:'Finish the campaign to unlock.',endless:'Endless',stage:'Stage {n}',mEndless:'Endless mode',endCleared:'Board cleared!',endBonus:'Clear bonus +{b}',endTime:'+{t} s added',endScore:'Endless score {s}',endNext:'Next board',noMovesEnd:'Shuffle costs 15 seconds.',lbEndless:'Endless',lbHourly:'Rankings reshuffle every hour.',menu:'Menu',mResume:'Resume',mContinue:'Continue campaign · Level {n}',mNewCamp:'New campaign',mFree:'Free play',mLb:'Leaderboards',mSettings:'Settings',mBack:'Back',lbCamp:'Campaign',lbLevels:'Levels',lbYou:'You',lbNone:'No score yet. Play to join the board!',lbBots:'Rivals are bots for now.',lbRank:'Your rank: {r} of {n}',musVol:'Music volume',sndVol:'Sound volume',camp:'Campaign',campCont:'Continue · Level {n} · {s} pts',campNew:'New campaign',campClose:'Close',campScore:'Campaign score {s}',campDone:'Campaign complete! 🏆',campBest:'Best campaign: {s}',campNewBest:'New best campaign score!',freePlay:'Free play',lab:'Sound style',lab_set:'Tile sounds',lab_sel:'Pick tile',lab_match:'Match',settings:'Settings',song:'Song',song1:'Song 1',song2:'Song 2',songAll:'Both songs',on:'On',off:'Off',langLbl:'Language',
+ en:{time:'Time',timeLeft:'Time left',tiles:'Tiles',moves:'Moves',hint:'Hint',undo:'Undo',shuffle:'Shuffle',newg:'New',music:'Music',sound:'Sound',lang:'ES',noMovesCamp:'Shuffle, undo a move or retry the level.',undo10:'Undo 10',endLocked:'Finish the campaign to unlock.',endless:'Endless',stage:'Stage {n}',mEndless:'Endless mode',endCleared:'Board cleared!',endBonus:'Clear bonus +{b}',endTime:'+{t} s added',endScore:'Endless score {s}',endNext:'Next board',noMovesEnd:'Shuffle costs 15 seconds.',lbEndless:'Endless',lbHourly:'Rankings reshuffle every hour.',menu:'Menu',mResume:'Resume',mContinue:'Continue campaign · Level {n}',mNewCamp:'New campaign',mFree:'Free play',mLb:'Leaderboards',mSettings:'Settings',mBack:'Back',lbCamp:'Campaign',lbLevels:'Levels',lbYou:'You',lbNone:'No score yet. Play to join the board!',lbBots:'Rivals are bots for now.',lbRank:'Your rank: {r} of {n}',musVol:'Music volume',sndVol:'Sound volume',camp:'Campaign',campCont:'Continue · Level {n} · {s} pts',campNew:'New campaign',campClose:'Close',campScore:'Campaign score {s}',campDone:'Campaign complete! 🏆',campBest:'Best campaign: {s}',campNewBest:'New best campaign score!',freePlay:'Free play',lab_sel:'Pick tile',lab_match:'Match',settings:'Settings',song:'Song',song1:'Song 1',song2:'Song 2',songAll:'Both songs',on:'On',off:'Off',langLbl:'Language',
   grpNew:'Layouts',diamond:'Diamond',cross:'Cross',ring:'Ring',butterfly:'Butterfly',pagoda:'Pagoda',heart:'Heart',hourglass:'Hourglass',grpLevels:'Levels',grpClassic:'Classic layouts',
   sou4:'Level 1 · Sou 4',sou6:'Level 2 · Sou 6',sou8:'Level 3 · Sou 8',pin1:'Level 4 · Pin 1',pin3:'Level 5 · Pin 3',pin5:'Level 6 · Pin 5',man3:'Level 7 · Man 3',man4:'Level 8 · Man 4',man5:'Level 9 · Man 5',score:'Score',cat_pin:'Pins',cat_sou:'Sou',cat_man:'Man',cat_honor:'Honors',cat_wild:'Flowers',bonus:'Time bonus +{b}',scoreLine:'Score {s}',bestScore:'Best score: {s}',newBestScore:'New best score!',turtle:'Turtle',pyramid:'Pyramid',easy:'Easy',
   
   win:'You win! 🎉',levelDone:'Level complete! 🎉',summary:'Time {t} · {m} moves',remain:'Time left {t}',best:'Best: {t}',newBest:'New best time!',
   again:'Play again',playNext:'Play Next',next:'Next level',retry:'Try again',noMoves:'No more moves',noMovesText:'Shuffle the remaining tiles, or undo a move.',
   timeUp:"Time's up!",timeUpText:'You ran out of time with {n} tiles left.',shuffled:'Tiles shuffled',combo:'Combo'},
- es:{time:'Tiempo',timeLeft:'Tiempo',tiles:'Fichas',moves:'Jugadas',hint:'Pista',undo:'Deshacer',shuffle:'Mezclar',newg:'Nueva',music:'Música',sound:'Sonido',lang:'EN',noMovesCamp:'Mezcla, deshaz una jugada o reintenta el nivel.',undo10:'Deshacer 10',endLocked:'Completa la campaña para desbloquearlo.',endless:'Infinito',stage:'Etapa {n}',mEndless:'Modo infinito',endCleared:'¡Tablero completado!',endBonus:'Bono +{b}',endTime:'+{t} s de tiempo',endScore:'Puntos infinito {s}',endNext:'Siguiente tablero',noMovesEnd:'Mezclar cuesta 15 segundos.',lbEndless:'Infinito',lbHourly:'La clasificación se reordena cada hora.',menu:'Menú',mResume:'Reanudar',mContinue:'Continuar campaña · Nivel {n}',mNewCamp:'Nueva campaña',mFree:'Juego libre',mLb:'Clasificaciones',mSettings:'Ajustes',mBack:'Atrás',lbCamp:'Campaña',lbLevels:'Niveles',lbYou:'Tú',lbNone:'Aún sin puntaje. ¡Juega para entrar!',lbBots:'Por ahora los rivales son bots.',lbRank:'Tu puesto: {r} de {n}',musVol:'Volumen de la música',sndVol:'Volumen de sonidos',camp:'Campaña',campCont:'Continuar · Nivel {n} · {s} pts',campNew:'Nueva campaña',campClose:'Cerrar',campScore:'Puntos de campaña {s}',campDone:'¡Campaña completada! 🏆',campBest:'Mejor campaña: {s}',campNewBest:'¡Nuevo récord de campaña!',freePlay:'Juego libre',lab:'Estilo de sonido',lab_set:'Sonidos de fichas',lab_sel:'Elegir ficha',lab_match:'Pareja',settings:'Ajustes',song:'Canción',song1:'Canción 1',song2:'Canción 2',songAll:'Las dos',on:'Sí',off:'No',langLbl:'Idioma',
+ es:{time:'Tiempo',timeLeft:'Tiempo',tiles:'Fichas',moves:'Jugadas',hint:'Pista',undo:'Deshacer',shuffle:'Mezclar',newg:'Nueva',music:'Música',sound:'Sonido',lang:'EN',noMovesCamp:'Mezcla, deshaz una jugada o reintenta el nivel.',undo10:'Deshacer 10',endLocked:'Completa la campaña para desbloquearlo.',endless:'Infinito',stage:'Etapa {n}',mEndless:'Modo infinito',endCleared:'¡Tablero completado!',endBonus:'Bono +{b}',endTime:'+{t} s de tiempo',endScore:'Puntos infinito {s}',endNext:'Siguiente tablero',noMovesEnd:'Mezclar cuesta 15 segundos.',lbEndless:'Infinito',lbHourly:'La clasificación se reordena cada hora.',menu:'Menú',mResume:'Reanudar',mContinue:'Continuar campaña · Nivel {n}',mNewCamp:'Nueva campaña',mFree:'Juego libre',mLb:'Clasificaciones',mSettings:'Ajustes',mBack:'Atrás',lbCamp:'Campaña',lbLevels:'Niveles',lbYou:'Tú',lbNone:'Aún sin puntaje. ¡Juega para entrar!',lbBots:'Por ahora los rivales son bots.',lbRank:'Tu puesto: {r} de {n}',musVol:'Volumen de la música',sndVol:'Volumen de sonidos',camp:'Campaña',campCont:'Continuar · Nivel {n} · {s} pts',campNew:'Nueva campaña',campClose:'Cerrar',campScore:'Puntos de campaña {s}',campDone:'¡Campaña completada! 🏆',campBest:'Mejor campaña: {s}',campNewBest:'¡Nuevo récord de campaña!',freePlay:'Juego libre',lab_sel:'Elegir ficha',lab_match:'Pareja',settings:'Ajustes',song:'Canción',song1:'Canción 1',song2:'Canción 2',songAll:'Las dos',on:'Sí',off:'No',langLbl:'Idioma',
   grpNew:'Tableros',diamond:'Diamante',cross:'Cruz',ring:'Anillo',butterfly:'Mariposa',pagoda:'Pagoda',heart:'Corazón',hourglass:'Reloj de arena',grpLevels:'Niveles',grpClassic:'Tableros clásicos',
   sou4:'Nivel 1 · Sou 4',sou6:'Nivel 2 · Sou 6',sou8:'Nivel 3 · Sou 8',pin1:'Nivel 4 · Pin 1',pin3:'Nivel 5 · Pin 3',pin5:'Nivel 6 · Pin 5',man3:'Nivel 7 · Man 3',man4:'Nivel 8 · Man 4',man5:'Nivel 9 · Man 5',score:'Puntos',cat_pin:'Pines',cat_sou:'Sou',cat_man:'Man',cat_honor:'Honores',cat_wild:'Flores',bonus:'Bono de tiempo +{b}',scoreLine:'Puntos {s}',bestScore:'Mejor puntaje: {s}',newBestScore:'¡Nuevo mejor puntaje!',turtle:'Tortuga',pyramid:'Pirámide',easy:'Fácil',
   
@@ -545,16 +541,6 @@ function applyLang(){
   $('bShuffle').textContent=T('shuffle');$('bNew').textContent=T('newg');
   $('tSet').textContent=T('settings');$('tMusic').textContent=T('music');$('tSong').textContent=T('song');$('tSound').textContent=T('sound');$('tMusVol').textContent=T('musVol');$('tSndVol').textContent=T('sndVol');$('tLang').textContent=T('langLbl');$('bSet').title=T('settings');
   const ss=$('songSel');ss.innerHTML='';[['1',T('song1')]].forEach(([v,l])=>{const o=document.createElement('option');o.value=v;o.textContent=l;ss.appendChild(o);});ss.value=music.mode();
-  $('tLab').textContent=T('lab');
-  const lab=$('lab');lab.innerHTML='';
-  ['set'].forEach(k=>{
-    const row=document.createElement('div');row.className='srow';
-    const sp=document.createElement('span');sp.textContent=T('lab_'+k);
-    const se=document.createElement('select');(sfx.names[lang]||sfx.names.en)[k].forEach((n,i)=>{const o=document.createElement('option');o.value=i;o.textContent=n;se.appendChild(o);});se.value=sfx.getV(k);
-    se.onchange=()=>{sfx.setV(k,+se.value);sfx.preview(k);};
-    const b=document.createElement('button');b.textContent='\u25B6';b.onclick=()=>sfx.preview(k);
-    row.appendChild(sp);row.appendChild(se);row.appendChild(b);lab.appendChild(row);
-  });
   $('langSel').value=lang;syncSwitches();
   buildSelect();updateUI();
 }
@@ -632,25 +618,16 @@ const sfx=(()=>{
     g.gain.value=vel;s.connect(g);g.connect(master);s.start(t);
     return s.buffer.duration;
   }
-  /* the player chooses only the tile sound set (Wooden / Stone) in Settings */
-  const V={set:0};
-  try{const v=+store.getItem('tms_w_set');if(v===1)V.set=1;}catch(e){}
-  /* sound sets: pick up / put back / match belong together */
-  const SETS=[
-    {clip:'f_tap',mclip:'hit_f',pick:t=>smp('f_tap',t,.9),put:t=>smp('f_tap',t,.7,1,.74),match:t=>smp('hit_f',t,1)},          // F: everything built on the domino strike
-    {clip:'tap',mclip:'hit_g',pick:t=>smp('tap',t,.9),put:t=>smp('tap',t,.75,1,.72),match:t=>smp('hit_g',t,1)}                // Hard: the first AI tap, put down, pick match
-  ];
-  const rateOf=i=>Math.pow(2,(PENT[i%5]+12*Math.floor(i/5))/12);
+  /* tile sounds, all built on the same domino strike: pick up, put back (falling tone), match */
+  const TILE={pick:t=>smp('f_tap',t,.9),put:t=>smp('f_tap',t,.7,1,.74),match:t=>smp('hit_f',t,1)};
   /* blocked tile: a soft thud */
   function thud(t){const o=ac.createOscillator(),g=ac.createGain();o.type='sine';o.frequency.setValueAtTime(170,t);o.frequency.exponentialRampToValueAtTime(95,t+.12);
     g.gain.setValueAtTime(.22,t);g.gain.exponentialRampToValueAtTime(.0001,t+.14);o.connect(g);g.connect(bus);o.start(t);o.stop(t+.16);}
   /* combo: a bell that climbs with the chain + a faint tile tick */
-  function bell(t,c){const n=Math.min(Math.max(0,c-1),14),f=note(n);tone(f,t+.03,.07,.9);tone(f*2,t+.03,.03,.6,1.4);if(c>=4)tone(note(n+2),t+.12,.06,.8);if(c>=7)tone(note(n+4),t+.2,.06,.9,1.4);smp(SETS[V.set].clip,t+.01,.16,1.5+.06*Math.min(c,8));}
+  function bell(t,c){const n=Math.min(Math.max(0,c-1),14),f=note(n);tone(f,t+.03,.07,.9);tone(f*2,t+.03,.03,.6,1.4);if(c>=4)tone(note(n+2),t+.12,.06,.8);if(c>=7)tone(note(n+4),t+.2,.06,.9,1.4);smp('f_tap',t+.01,.16,1.5+.06*Math.min(c,8));}
   /* victory: a tile shuffle, then the stack is tidied */
   function fanfare(t){const d=smp('sh_1',t,.95)||0,e=t+d+.04;smp('hit_f',e,.8);smp('hit_g',e+.13,.9);
     [0,2,3].forEach((k,j)=>tone(note(k,523.25),e+.2+j*.07,.09,2));}
-  /* the names players see in Settings, in the same order as SETS */
-  const NAMES={en:{set:['Wooden','Stone']},es:{set:['Madera','Piedra']}};
   function sweep(t,dur,vel){
     const s=ac.createBufferSource();s.buffer=noiseBuf;s.loop=true;
     const bp=ac.createBiquadFilter();bp.type='bandpass';bp.Q.value=2.5;
@@ -666,16 +643,11 @@ const sfx=(()=>{
     setVol(p){sv=Math.max(0,Math.min(1,p/100));try{store.setItem('tms_vol_sfx',Math.round(p));}catch(e){}if(master&&!muted&&!sysOff)master.gain.value=sv;},
     suspend(){if(ac&&ac.state==='running')ac.suspend();},
     resume(){if(ac&&ac.state==='suspended'&&!sysOff&&!sysPaused)ac.resume();},
-    select(face){if(!ok())return;SETS[V.set].pick(ac.currentTime);},                    // a tile picked up
-    deselect(){if(!ok())return;SETS[V.set].put(ac.currentTime);},                      // ... and put back
-    names:NAMES,getV:k=>V[k],
-    setV(k,i){V[k]=i;try{store.setItem('tms_w_'+k,i);}catch(e){}},
-    preview(k){init();if(!ac||muted||sysOff)return;const t=ac.currentTime+.02;
-      if(k==='sel'){SETS[V.set].pick(t);}
-      else if(k==='set'){SETS[V.set].pick(t);SETS[V.set].put(t+.55);SETS[V.set].match(t+1.1);}
-      },
+    select(face){if(!ok())return;TILE.pick(ac.currentTime);},                    // a tile picked up
+    deselect(){if(!ok())return;TILE.put(ac.currentTime);},                      // ... and put back
+    preview(){init();if(!ac||muted||sysOff)return;TILE.pick(ac.currentTime+.02);},      // the volume slider
     blocked(){if(!ok())return;thud(ac.currentTime);},
-    match(combo,delay){if(!ok())return;const t=ac.currentTime+(delay||0);SETS[V.set].match(t);if(combo>=2)bell(t,combo);},
+    match(combo,delay){if(!ok())return;const t=ac.currentTime+(delay||0);TILE.match(t);if(combo>=2)bell(t,combo);},
     hint(){if(!ok())return;const t=ac.currentTime;tone(1318.5,t,.1,.7,1.5);tone(1760,t+.09,.1,.8,1.5);},
     undo(){if(!ok())return;const t=ac.currentTime;tone(784,t,.13,.45);tone(587.3,t+.07,.13,.55);},
     shuffle(){if(!ok())return;const t=ac.currentTime;sweep(t,.55,.16);
@@ -738,7 +710,7 @@ $('bMusic').onclick=()=>{music.toggle();syncSwitches();};
 $('songSel').onchange=e=>music.setMode(e.target.value);
 $('rMus').value=music.getVol();$('rSnd').value=sfx.getVol();
 $('rMus').oninput=e=>music.setVol(+e.target.value);
-$('rSnd').oninput=e=>sfx.setVol(+e.target.value);$('rSnd').onchange=()=>sfx.preview('sel');
+$('rSnd').oninput=e=>sfx.setVol(+e.target.value);$('rSnd').onchange=()=>sfx.preview();
 $('bSet').onclick=e=>{e.stopPropagation();$('setPanel').classList.toggle('show');};
 document.addEventListener('pointerdown',e=>{if(!e.target.closest('#setPanel,#bSet,#mSet'))$('setPanel').classList.remove('show');},true);
 
