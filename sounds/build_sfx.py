@@ -101,8 +101,6 @@ CLIPS = {  # name: (samples, peak dBFS, end fade ms)
     "hit_g": (mix((tap, 0, 1), (resample(tap, .87), 9, .8), (domino, 4, .55)), -3, 8),
     # generated shuffles (MOSS), 22.05 kHz to keep the page light
     "sh_1": (gen("shuffle_p1_2", .9, 1.7), -3, 1, 2),
-    "sh_2": (gen("shuffle_p2_2", .3, 2.8), -3, 1, 2),
-    "sh_3": (gen("shuffle_p3_1", .0, 2.4), -3, 1, 2),
 }
 
 os.makedirs(os.path.join(HERE, "game"), exist_ok=True)
